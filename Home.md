@@ -7,7 +7,7 @@ This repository contains the code for the generation of several docker container
 * **ghcr.io/shopware5/docker-images-testing/zip**:shopware_{{ shopware_versions }}_{{ shopware_zip }}_{{ mysql_versions }}_${{ php_versions }}_{{ consentManager }} contains a build shopware based on a release zip
 * **ghcr.io/shopware5/docker-images-testing/latest**:shopware_{{ shopware_versions }}_{{ shopware_zip }}_{{ mysql_versions }}_${{ php_versions }}_{{ consentManager }} contains a build shopware based on the nightly release zip of [this action](https://github.com/shopware5/shopware/actions/workflows/create-release.yml)
 
-Also, it contains the basics for creating unit tests pipelines with the corresponding containers.
+The containers are built with their GitHub actions on push or workflow trigger.
 
 ## Container running
 
@@ -22,7 +22,9 @@ Also included in node and NPM.
 
 ## Testing
 
-This repository does also provide pre-defined test suits or analytics which can be used for plugins.
+
+Next to the containers, the repository contains the basics for creating with the corresponding containers.
+It provides pre-defined test suits or analytics which can be used for plugins.
 
 * JavaScript code analysis
 * PHP code analysis
