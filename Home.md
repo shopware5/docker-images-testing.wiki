@@ -6,3 +6,26 @@ This repository contains the code for the generation of several docker container
 * **ghcr.io/shopware5/docker-images-testing/install**:_{{ shopware_versions }}_{{ shopware_zip }}_{{ mysql_versions }}_${{ php_versions }}_{{ consentManager }} contains a build shopware based on the git branch
 * **ghcr.io/shopware5/docker-images-testing/zip**:shopware_{{ shopware_versions }}_{{ shopware_zip }}_{{ mysql_versions }}_${{ php_versions }}_{{ consentManager }} contains a build shopware based on a release zip
 * **ghcr.io/shopware5/docker-images-testing/latest**:shopware_{{ shopware_versions }}_{{ shopware_zip }}_{{ mysql_versions }}_${{ php_versions }}_{{ consentManager }} contains a build shopware based on the nightly release zip of [this action](https://github.com/shopware5/shopware/actions/workflows/create-release.yml)
+
+Also, it contains the basics for creating unit tests pipelines with the corresponding containers.
+
+## Container running
+
+The Running Container is an all-in-one container to run Shopware.
+It starts a supervisor process which takes care of the following programs:
+
+* php-fpm
+* mysql
+* nginx
+
+Also included in node and NPM. 
+
+## Testing
+
+This repository does also provide pre-defined test suits or analytics which can be used for plugins.
+
+* JavaScript code analysis
+* PHP code analysis
+* PHP unit tests
+
+The [example](https://github.com/shopware5/SwagImportExport/blob/main/.github/workflows/call-plugin-workflow.yml) shows the usage.
